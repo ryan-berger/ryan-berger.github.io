@@ -46,7 +46,7 @@ adjacent_{(2,3)}=\\{(2, 3), (1, 4), (3, 2)\\}
 $$
 
 The above set causes an UNSAT because the _only_ solution has a queen on \\((1, 4), (3, 2)\\), which is
-a contradiction of our \\(atMostOne\\) constraint!
+a contradiction in our \\(atMostOne\\) constraint!
 
 Rather than taking \\(atMostOne\\) of the set of _all_ adjacent diagonals at an edge, the fix is 
 to generate an \\(atMostOne\\) constraint for each adjacent diagonal at the edge independently. In this case, 
