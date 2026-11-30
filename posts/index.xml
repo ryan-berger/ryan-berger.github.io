@@ -4,10 +4,22 @@
     <title>Posts on Ryan Berger&#39;s Page</title>
     <link>https://ryan.berge.rs/posts/</link>
     <description>Recent content in Posts on Ryan Berger&#39;s Page</description>
-    <generator>Hugo -- 0.164.0</generator>
+    <generator>Hugo -- 0.170.1</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 23 Jul 2026 00:00:00 -0700</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 11:00:00 -0700</lastBuildDate>
     <atom:link href="https://ryan.berge.rs/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Queens Two: The Squeakuel</title>
+      <link>https://ryan.berge.rs/posts/queens-two/</link>
+      <pubDate>Sun, 29 Nov 2026 11:00:00 -0700</pubDate>
+      <guid>https://ryan.berge.rs/posts/queens-two/</guid>
+      <description>&lt;p&gt;Last year I wrote a Firefox extension to get the world record on &lt;a href=&#34;https://ryan.berge.rs/posts/queens&#34;&gt;LinkedIn&amp;rsquo;s Queens using SAT&lt;/a&gt;.
+While reviving the project, I realized there was a bug when it was unable to solve a recent puzzle, which sent
+me down a rabbithole to fix it.&lt;/p&gt;
+&lt;p&gt;I&amp;rsquo;ve also begun working through a &lt;a href=&#34;https://vertex.degree&#34;&gt;graph theory textbook&lt;/a&gt;, and found there was a graph theoretic
+approach to solving Star Battle (which Queens effectively rips off) that paints
+&lt;a href=&#34;https://ryan.berge.rs/posts/queens#an-aside&#34;&gt;my failed attempt&lt;/a&gt; on the previous blog post in a much better light than I gave myself credit for.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>A New Chapter</title>
       <link>https://ryan.berge.rs/posts/new-chapter/</link>
